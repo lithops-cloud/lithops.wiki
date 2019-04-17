@@ -1,4 +1,6 @@
 ### Question: "Tasks failed with timeout"
+#### Cause
+It might that your invocation is running too much and hit maximal allowed running time. In this case, try to reduce input data to the invocation. For example, experimenting with chunk size, may trigger PyWren to generate more invocations against data from IBM COS, where each inviocation process a single chunk size
 
 ### Question: "Tasks failed with out of memory"
 
