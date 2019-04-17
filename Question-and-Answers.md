@@ -1,6 +1,9 @@
 ### Question: "Tasks failed with timeout"
 #### Cause
-It might that your invocation is running too much and hit maximal allowed running time. In this case, try to reduce input data to the invocation. For example, experimenting with chunk size, may trigger PyWren to generate more invocations against data from IBM COS, where each inviocation process a single chunk size
+It might that your invocation is running too much and hit maximal allowed running time. 
+
+### Steps to resolve
+Try to reduce input data to the invocation. For example, experimenting with chunk size, may trigger PyWren to generate more invocations against data from IBM COS, where each inviocation process a single chunk size. If input data is array, make less partitions. See [example](https://github.com/pywren/pywren-ibm-cloud/blob/master/examples/monte_carlo/stock_prediction_monte_carlo_with_PyWren.ipynb) of stock prediction with Monte Carlo
 
 ### Question: "Tasks failed with out of memory"
 
