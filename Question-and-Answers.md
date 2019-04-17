@@ -5,7 +5,7 @@
 ### Question: "Tasks failed with ‘error’: ‘Too many concurrent requests in flight (count: X, allowed: Y).’}"
 #### Cause
 
-PyWren generates too many concurrent requests and hit limitation of maximum concurrent requests.
+PyWren generates too many concurrent invocations and hit limitation of maximum concurrent invocations.
 
 #### Steps to resolve
 
